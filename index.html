@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Wijaya Kusuma">
+  <title>Zero to Hero From Je — Karya Wijaya Kusuma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"></script>
+</head>
+
+<body>
+
+  <main class="zth-stage">
+    <canvas class="zth-canvas" aria-hidden="true"></canvas>
+
+    <div class="zth-controls">
+      <button class="zth-music-btn" type="button" aria-pressed="false" aria-label="Putar atau jeda musik latar">
+        <svg class="zth-music-btn__icon-play" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+        </svg>
+        <svg class="zth-music-btn__icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7 5.5h3.5v13H7zm6.5 0H17v13h-3.5z" fill="currentColor" />
+        </svg>
+        <span class="zth-music-btn__label">Play Musik</span>
+      </button>
+
+      <button class="zth-story-btn" type="button" aria-pressed="false"
+        aria-label="Tampilkan kisah tokoh dalam partikel">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="M11 6.5h2v2h-2zM11 10.5h2v7h-2z" fill="currentColor" />
+        </svg>
+        <span class="zth-story-btn__label">Mulai Perjalanan</span>
+      </button>
+    </div>
+
+    <ul class="zth-roster">
+      <li class="zth-item" data-type="intro"
+        data-story="Setiap cahaya besar lahir dari gelap yang paling pekat. Mereka yang hari ini mengubah dunia, pernah berdiri di titik paling rapuh tanpa kepastian, tanpa jalan pintas. Ini bukan sekadar kisah sukses. Ini tentang bertahan saat tak ada alasan untuk tetap melangkah.">
+        <h1 class="zth-name">Zero to Hero From Je</h1>
+        <p class="zth-role">Sebuah Karya oleh Wijaya Kusuma</p>
+      </li>
+      <li class="zth-item" data-img="jensen-huang.jpg"
+        data-story="Berimigrasi ke AS di usia 9 tahun, ia dikirim ke sekolah asrama keras di Kentucky. Sering dirundung dan dipaksa membersihkan seluruh toilet asrama setiap hari, lalu sejak usia 15 tahun bekerja sebagai tukang cuci piring di Denny's demi membiayai sekolahnya.">
+        <h2 class="zth-name">Jensen Huang</h2>
+        <p class="zth-role">CEO NVIDIA</p>
+      </li>
+      <li class="zth-item" data-img="linus-torvalds.jpg"
+        data-story="Tumbuh di keluarga jurnalis sederhana di Finlandia, ia menulis kode awal sistem operasinya sendirian di kamar kecil dengan tirai tertutup karena tak mampu membeli OS komersial. Ia rela melepas potensi puluhan miliar dolar dengan menggratiskan Linux dan Git demi dunia.">
+        <h2 class="zth-name">Linus Torvalds</h2>
+        <p class="zth-role">Pencipta Kernel Linux</p>
+      </li>
+      <li class="zth-item" data-img="tim-berners-lee.jpg"
+        data-story="Proposal awal World Wide Web buatannya sempat ditolak dan dianggap tidak jelas oleh atasannya di CERN. Ketika temuannya berhasil, ia menolak mematenkannya dan melepas peluang menjadi triliuner agar internet bisa diakses gratis oleh seluruh umat manusia.">
+        <h2 class="zth-name">Tim Berners-Lee</h2>
+        <p class="zth-role">Penemu World Wide Web</p>
+      </li>
+      <li class="zth-item" data-img="jack-ma.jpg"
+        data-story="Tumbuh serba kekurangan di Hangzhou, ia gagal ujian masuk universitas 3 kali dan ditolak melamar kerja lebih dari 30 kali. Ia menjadi satu-satunya pelamar yang ditolak KFC di kotanya dan bertahan hidup dengan gaji guru hanya sekitar 12 dolar per bulan.">
+        <h2 class="zth-name">Jack Ma</h2>
+        <p class="zth-role">Pendiri Alibaba</p>
+      </li>
+      <li class="zth-item" data-img="larry-ellison.jpg"
+        data-story="Ditinggalkan ayah kandungnya sebelum lahir dan ditelantarkan ibunya saat berusia 9 bulan. Dibesarkan di apartemen sempit Chicago, ia sering menerima kekerasan verbal dari ayah angkatnya yang menyebutnya tak akan pernah sukses, hingga akhirnya putus kuliah.">
+        <h2 class="zth-name">Larry Ellison</h2>
+        <p class="zth-role">Pendiri Oracle</p>
+      </li>
+      <li class="zth-item" data-img="jan-koum.jpg"
+        data-story="Masa kecilnya dihabiskan di desa miskin Ukraina yang sering tanpa listrik maupun air hangat. Setelah melarikan diri ke AS bersama ibunya yang mengidap kanker, mereka bertahan hidup dengan kupon bantuan makanan pemerintah dan Jan bekerja sebagai tukang sapu toko kelontong.">
+        <h2 class="zth-name">Jan Koum</h2>
+        <p class="zth-role">Pendiri WhatsApp</p>
+      </li>
+      <li class="zth-item" data-img="zhou-qunfei.jpg"
+        data-story="Ibunya meninggal saat ia berusia 5 tahun, sementara ayahnya mengalami kebutaan dan kehilangan jari akibat kecelakaan pabrik. Ia putus sekolah di usia 16 tahun dan merantau menjadi buruh pabrik kaca harian berupah 1 dolar per hari sambil tidur di bedeng sempit demi keluarganya.">
+        <h2 class="zth-name">Zhou Qunfei</h2>
+        <p class="zth-role">Pendiri Lens Technology</p>
+      </li>
+      <li class="zth-item" data-img="amancio-ortega.jpg"
+        data-story="Putra pekerja rel kereta api di Spanyol yang sering kesulitan membeli makanan. Di usia 14 tahun, ia melihat ibunya menangis karena ditolak berutang bahan makanan di toko kelontong, membuatnya langsung berhenti sekolah untuk bekerja sebagai pesuruh toko baju.">
+        <h2 class="zth-name">Amancio Ortega</h2>
+        <p class="zth-role">Pendiri Zara</p>
+      </li>
+      <li class="zth-item" data-img="li-ka-shing.jpg"
+        data-story="Melarikan diri sebagai pengungsi perang ke Hong Kong dan putus sekolah di usia 15 tahun setelah ayahnya wafat akibat TBC. Sebagai anak tertua, ia menghidupi keluarga dengan bekerja hingga 16 jam sehari sebagai buruh pabrik bunga plastik dengan paru-paru terpapar debu kimia.">
+        <h2 class="zth-name">Li Ka-shing</h2>
+        <p class="zth-role">Konglomerat CK Hutchison</p>
+      </li>
+      <li class="zth-item" data-img="oprah-winfrey.jpg"
+        data-story="Lahir dari ibu remaja yang sangat miskin di pedesaan Mississippi dan dibesarkan neneknya dalam kemiskinan ekstrem, hingga pernah memakai pakaian dari karung kentang. Masa kecil dan remajanya diwarnai pelecehan serta kekerasan sebelum bangkit lewat beasiswa kuliah.">
+        <h2 class="zth-name">Oprah Winfrey</h2>
+        <p class="zth-role">Ratu Media AS</p>
+      </li>
+      <li class="zth-item" data-img="do-won-chang.jpg"
+        data-story="Datang ke AS sebagai imigran asal Korea Selatan tanpa modal uang maupun kemampuan bahasa Inggris. Demi menyambung hidup bersama istrinya, ia bekerja 3 shift sekaligus setiap hari sebagai petugas kebersihan kantor, penjaga pom bensin, dan pelayan kedai kopi.">
+        <h2 class="zth-name">Do Won Chang</h2>
+        <p class="zth-role">Pendiri Forever 21</p>
+      </li>
+      <li class="zth-item" data-img="cristiano-ronaldo.jpg"
+        data-story="Tumbuh di rumah beratap seng bocor di Madeira, Portugal, dengan ayah pecandu alkohol dan ibu tukang masak serta pembersih rumah. Kemiskinan begitu parah hingga ibunya sempat berniat menggugurkan kandungan, dan di usia 15 tahun ia sempat divonis kelainan jantung.">
+        <h2 class="zth-name">Cristiano Ronaldo</h2>
+        <p class="zth-role">Pesepak Bola</p>
+      </li>
+      <li class="zth-item" data-img="ingvar-kamprad.jpg"
+        data-story="Tumbuh di daerah pertanian terpencil dan tandus di Swedia sambil menderita disleksia berat yang menyulitkannya membaca dan menulis. Demi membantu ekonomi keluarga, ia mengayuh sepedanya dari rumah ke rumah di tengah dinginnya cuaca untuk berjualan korek api, ikan, dan benih.">
+        <h2 class="zth-name">Ingvar Kamprad</h2>
+        <p class="zth-role">Pendiri IKEA</p>
+      </li>
+      <li class="zth-item" data-img="djoko-susanto.jpg"
+        data-story="Pendidikannya terhenti di kelas 1 SMA karena sekolahnya ditutup pemerintah saat itu. Tanpa ijazah tinggi, ia memulai hidup dengan menjaga kios kelontong sederhana milik orang tuanya di Pasar Arjuna, Jakarta, yang sempat ludes terbakar sehingga memaksanya merintis ulang dari titik nol.">
+        <h2 class="zth-name">Djoko Susanto</h2>
+        <p class="zth-role">Pendiri Alfamart</p>
+      </li>
+      <li class="zth-item" data-img="colonel-sanders.jpg"
+        data-story="Yatim di usia 6 tahun dan putus sekolah di kelas 7 untuk menjadi buruh tani. Ia dipecat puluhan kali, ditinggal keluarga karena bangkrut, restorannya terbakar lalu mati akibat jalan tol baru, hingga di usia 65 tahun tidur di kursi belakang mobil tuanya dan ditolak 1.009 kali sebelum resep ayamnya diterima.">
+        <h2 class="zth-name">Colonel Harland Sanders</h2>
+        <p class="zth-role">Pendiri KFC</p>
+      </li>
+      <li class="zth-item" data-img="wijaya-kusuma.jpg"
+        data-story="Ingin kaya raya aja sih, cerita sedihnya pas udah sukses aja :v">
+        <h2 class="zth-name">Wijaya Kusuma</h2>
+        <p class="zth-role">Visioner Teknologi di Masa Depan</p>
+      </li>
+    </ul>
+
+    <p class="zth-hint" aria-hidden="true">Scroll</p>
+    <audio id="zth-audio" src="./audio/backsound.mp3" preload="auto"></audio>
+  </main>
+
+  <script src="./script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      ZeroToHero.init({
+        imgDir: 'img/',
+        particleCount: 100000,
+        sampleSize: 400,
+        distortion: 1.5,
+        speed: 2,
+        hover: 0.5,
+        burst: 1,
+        size: 1,
+        grain: 3,
+        grainColor: 1,
+        drift: 1,
+        background: '#0b0a0f',
+      }).catch(console.error);
+    });
+  </script>
+</body>
+
+</html>
