@@ -1,5 +1,5 @@
 /**
- * Zero to Hero From Je
+ * From Zero to Hero
  * Karya: Wijaya Kusuma
  *
  * Engine simulasi partikel WebGL2 (Transform Feedback) untuk merender potret tokoh
@@ -9,7 +9,7 @@
   'use strict';
 
   const AUTHOR_SIGNATURE = Object.freeze({
-    project: 'Zero to Hero From Je',
+    project: 'From Zero to Hero',
     author: 'Wijaya Kusuma',
     year: 2026,
     fingerprint: '5a65726f2d746f2d4865726f2d46726f6d2d4a653a3a57696a6179612d4b7573756d61',

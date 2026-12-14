@@ -1,4 +1,4 @@
-# Zero to Hero From Je
+# From Zero to Hero
 
 > *"Setiap cahaya besar lahir dari gelap yang paling pekat. Mereka yang hari ini mengubah dunia, pernah berdiri di titik paling rapuh tanpa kepastian, tanpa jalan pintas. Ini bukan sekadar kisah sukses. Ini tentang bertahan saat tak ada alasan untuk tetap melangkah."*
 

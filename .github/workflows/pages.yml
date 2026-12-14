@@ -1,4 +1,4 @@
-name: Deploy Zero to Hero From Je
+name: Deploy From Zero to Hero
 
 on:
   push:
