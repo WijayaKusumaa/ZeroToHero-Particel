@@ -4,6 +4,8 @@
 
 Eksperimen visual interaktif berbasis **WebGL2 Transform Feedback** yang menampilkan 100.000 partikel dinamis—dimulai dari kutipan pembuka, lalu bermorfosis menjadi potret 15 tokoh dunia beserta kisah perjuangan mereka dari titik nol, dan ditutup oleh **Wijaya Kusuma**.
 
+live web: https://wijayakusumaa.github.io/ZeroToHero-Particel/
+
 ## Fitur Utama
 
 - **Simulasi Partikel GPU (WebGL2 Transform Feedback)** — Posisi, kecepatan, *ABC flow*, dorongan kursor (*hover*), dan efek ledakan (*burst*) saat klik dihitung langsung di GPU.
